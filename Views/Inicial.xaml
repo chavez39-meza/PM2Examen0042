@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="PM2Examen0042.Views.Inicial"
+             Title="Registrar Sitio">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="20" Spacing="15">
+
+            <Label Text="Registrar Nuevo Sitio"
+                   FontSize="22"
+                   FontAttributes="Bold"
+                   HorizontalOptions="Center" />
+
+            <!-- Imagen del sitio -->
+            <Border StrokeShape="RoundRectangle 10" Stroke="Gray" HeightRequest="200">
+                <Image x:Name="imgSitio"
+           Source="placeholder.png"
+           Aspect="AspectFill" />
+            </Border>
+
+            <Button Text="📷 Tomar Foto"
+                    x:Name="btnFoto"
+                    Clicked="btnFoto_Clicked"
+                    BackgroundColor="#2196F3"
+                    TextColor="White"
+                    CornerRadius="8" />
+
+            <!-- Descripción -->
+            <Label Text="Descripción del sitio:" FontAttributes="Bold" />
+            <Entry x:Name="txtDescripcion"
+                   Placeholder="Ingrese una descripción..."
+                   MaxLength="100" />
+
+            <!-- Coordenadas (solo lectura) -->
+            <Label Text="Ubicación GPS:" FontAttributes="Bold" />
+            <HorizontalStackLayout Spacing="10">
+                <Entry x:Name="txtLatitud"
+                       Placeholder="Latitud"
+                       IsReadOnly="True"
+                       WidthRequest="160" />
+                <Entry x:Name="txtLongitud"
+                       Placeholder="Longitud"
+                       IsReadOnly="True"
+                       WidthRequest="160" />
+            </HorizontalStackLayout>
+
+            <Button Text="📍 Obtener Ubicación GPS"
+                    x:Name="btnGPS"
+                    Clicked="btnGPS_Clicked"
+                    BackgroundColor="#4CAF50"
+                    TextColor="White"
+                    CornerRadius="8" />
+
+            <!-- Guardar -->
+            <Button Text="💾 Guardar Sitio"
+                    x:Name="btnGuardar"
+                    Clicked="btnGuardar_Clicked"
+                    BackgroundColor="#FF5722"
+                    TextColor="White"
+                    CornerRadius="8"
+                    Margin="0,10,0,0" />
+
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>

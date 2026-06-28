@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="PM2Examen0042.Views.Mapa"
+             Title="Ubicación del Sitio">
+
+    <Grid RowDefinitions="*,Auto">
+
+        <WebView x:Name="mapaWeb" Grid.Row="0" />
+
+        <Button Grid.Row="1"
+                Text="📤 Compartir Imagen del Sitio"
+                Clicked="btnCompartir_Clicked"
+                BackgroundColor="#9C27B0"
+                TextColor="White"
+                Margin="20,10"
+                CornerRadius="8" />
+    </Grid>
+
+</ContentPage>
